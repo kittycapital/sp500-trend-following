@@ -4816,5 +4816,27 @@
       "Consumer Staples": 45.0,
       "Energy": 30.2
     }
+  },
+  {
+    "date": "2026-12-17",
+    "avg_score": 37.7,
+    "median_score": 30.0,
+    "strong_buy": 48,
+    "buy": 51,
+    "hold": 113,
+    "sell": 280,
+    "sectors": {
+      "Health Care": 46.4,
+      "Information Technology": 37.9,
+      "Financials": 35.3,
+      "Industrials": 37.1,
+      "Materials": 32.9,
+      "Communication Services": 52.8,
+      "Consumer Discretionary": 36.0,
+      "Utilities": 29.8,
+      "Consumer Staples": 40.4,
+      "Real Estate": 36.4,
+      "Energy": 28.8
+    }
   }
 ]
