@@ -4948,5 +4948,27 @@
       "Real Estate": 50.5,
       "Energy": 51.4
     }
+  },
+  {
+    "date": "2026-12-25",
+    "avg_score": 48.6,
+    "median_score": 45.0,
+    "strong_buy": 100,
+    "buy": 87,
+    "hold": 118,
+    "sell": 187,
+    "sectors": {
+      "Health Care": 60.7,
+      "Information Technology": 54.7,
+      "Financials": 39.0,
+      "Industrials": 48.4,
+      "Materials": 36.9,
+      "Communication Services": 67.0,
+      "Consumer Discretionary": 41.5,
+      "Consumer Staples": 41.6,
+      "Utilities": 43.3,
+      "Real Estate": 56.4,
+      "Energy": 51.7
+    }
   }
 ]
